@@ -1,0 +1,19 @@
+# Core Multi-Agent Framework
+pyautogen[retrievechat]<0.4
+
+# UI Framework
+gradio
+
+# LLM Connectors
+openai
+google-generativeai
+vertexai
+
+
+# RAG & Document Processing
+chromadb
+pypdf
+docx2txt
+
+# Utilities
+python-dotenv
